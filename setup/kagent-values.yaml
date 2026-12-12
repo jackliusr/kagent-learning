@@ -1,0 +1,9 @@
+providers:
+  default: openAI
+  openAI:
+    model: "deepseek-flash" # e.g., Qwen/Qwen3.5-35B-A3B
+    config:
+      baseUrl: "https://api.deepseek.com/v1"
+      # Important: default-model-config defaults to 'responses'. 
+      # Set to 'chatCompletions' for most local/BYO gateways (vLLM, LiteLLM, llama.cpp, Ollama).
+      apiFormat: "chatCompletions" 
